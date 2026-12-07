@@ -22,6 +22,17 @@
     - olgeni@freebsd.org
   categories:
     - sysutils
+- repo: nix_stable_26_11
+  srcname: taws
+  visiblename: taws
+  version: 1.2.1
+  origversion: null
+  status: outdated
+  summary: Terminal-based AWS resource viewer and manager
+  maintainers:
+    - eric@eric.dev.br
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: taws
   visiblename: taws
