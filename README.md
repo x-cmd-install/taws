@@ -37,22 +37,22 @@ Total: **16,165** lines of code across **76** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,273 · **Forks**: 74 · **Open issues**: 77 · **Contributors**: 12
+- **Stars**: 2,273 · **Forks**: 75 · **Open issues**: 78 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 65 · **Open PRs**: 4 · **Closed issues**: 63 · **Open issues**: 14 · **Commits**: 260
+- **Releases**: 21 · **Merged PRs**: 65 · **Open PRs**: 6 · **Closed issues**: 63 · **Open issues**: 15 · **Commits**: 260
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 2 | 0 | 3 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 2 | 0 | 5 | 0 |
-| last180d | 2026-07-04 | 0 | 4 | 3 | 1 | 6 | 9 |
-| 360d | 2026-01-05 | 19 | 49 | 4 | 47 | 14 | 132 |
-| last720d | 2025-01-10 | 21 | 65 | 4 | 63 | 14 | 260 |
+| 30d | 2026-12-02 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 4 | 0 | 4 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 4 | 0 | 6 | 0 |
+| last180d | 2026-07-05 | 0 | 4 | 5 | 1 | 7 | 9 |
+| 360d | 2026-01-06 | 18 | 46 | 6 | 45 | 15 | 132 |
+| last720d | 2025-01-11 | 21 | 65 | 6 | 63 | 15 | 260 |
 
 ## Release assets
 
@@ -65,14 +65,6 @@ Total: **16,165** lines of code across **76** files in the top 5 languages.
 | [taws-x86_64-pc-windows-msvc.zip](https://github.com/huseyinbabal/taws/releases/download/v1.3.0-rc.8/taws-x86_64-pc-windows-msvc.zip) | 3.0 MiB | `native/win/x64` |
 | [taws-x86_64-unknown-linux-musl.tar.gz](https://github.com/huseyinbabal/taws/releases/download/v1.3.0-rc.8/taws-x86_64-unknown-linux-musl.tar.gz) | 3.7 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/taws). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.2.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for taws lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `taws` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -82,4 +74,4 @@ Install metadata for taws lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:28:17Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:04:29Z._
